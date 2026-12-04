@@ -821,7 +821,7 @@ async function detailR(d,prev,next){const data={case:{overview:d.overview,goals:
 async function storeRetry(id,a,sub,useAI){const d=drill(id);const at=attemptsOf(id),prev=at[at.length-1];
  const rec={total:sub.total,sec:sub.sec,feedback:sub.feedback,answers:sub.answers,secs:a.rStart?Math.round((Date.now()-a.rStart)/1000):0,at:new Date().toISOString(),detail:null};
  if(useAI&&S.sample){S.grading=id+'r';updateBar();const b=$('#submit');if(b)b.textContent='Comparing with your last attempt…';try{rec.detail=await detailR(d,prev,rec)}catch(e){rec.detailErr=e&&e.code==='rate_limited'?'Claude is rate-limited, so the detailed comparison was skipped.':'The detailed comparison could not be written this time.'}}
- const t=S.tries[id]||{attempts:[]};t.attempts=(t.attempts||[]).concat([rec]).slice(-12);S.tries[id]=t;S.retry[id]=false;S.grading=null;S.armed=false;S.cmp[id]=null;
+ const t=S.tries[id]||{attempts:[]};t.attempts=(t.attempts||[]).concat([rec]).slice(-49);S.tries[id]=t;S.retry[id]=false;S.grading=null;S.armed=false;S.cmp[id]=null;
  if(S.db&&S.uid){try{await S.db.collection('data/users/'+S.uid).doc('tries_'+id).set({drillId:id,attempts:t.attempts})}catch(e){flash('Your attempt is shown here but could not be saved.')}}
  route(true);const el=$('#s-tries');if(el)el.scrollIntoView({behavior:'smooth'});
  flash('Attempt '+(t.attempts.length+1)+': '+rec.total+'/100 ('+(rec.total-prev.total>=0?'+':'')+(rec.total-prev.total)+' vs last). Your official score stays attempt 1.','',true)}
