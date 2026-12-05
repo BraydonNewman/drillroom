@@ -337,6 +337,39 @@ pre,.scroll{overflow-x:auto}
 @keyframes d3pop{0%{transform:scale(.97)}40%{transform:scale(1.02)}100%{transform:none}}
 @media(max-width:760px){.d3{margin:12px 12px 0;padding:10px 12px}.d3 .d3r{margin-left:0;width:100%}}
 .mixbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin:12px 0 0}
+
+.d3s{display:block;padding:10px 12px;border-radius:12px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:13px}
+.d3s .d3t{display:flex;justify-content:space-between;align-items:center;font-weight:700;margin:0 0 6px}
+.d3s .d3k{font-weight:600;color:var(--muted);font-size:12px}
+.d3s ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.d3s li{display:flex;align-items:center;gap:8px;color:var(--muted)}
+.d3s li i{width:14px;height:14px;border-radius:50%;border:1.5px solid var(--line);display:inline-grid;place-items:center;font-style:normal;font-size:9px;line-height:1;flex:none}
+.d3s li.on{color:var(--ink)}.d3s li.on i{background:var(--ok);border-color:var(--ok);color:#fff}
+.d3s .d3m{display:none}
+@media(max-width:760px){.d3s{padding:5px 10px;border-radius:999px;font-size:12.5px;font-weight:700;white-space:nowrap}.d3s .d3t,.d3s ul{display:none}.d3s .d3m{display:inline}}
+
+#gm{position:fixed;inset:0;z-index:80;background:rgba(10,15,40,.55);display:grid;place-items:center;padding:16px}#gm[hidden]{display:none}
+#gm .gmbox{background:var(--bg,#fff);color:var(--ink);border-radius:16px;max-width:560px;width:100%;padding:22px;box-shadow:0 20px 60px rgba(0,0,0,.35);max-height:92vh;overflow:auto}
+#gm h2{margin:0 0 6px}#gm .gmsteps{padding-left:0;list-style:none;display:grid;gap:12px;margin:14px 0}
+#gm textarea{width:100%;margin-top:6px;font:inherit;font-size:13px;padding:8px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit}
+#gm .row{display:flex;flex-wrap:wrap;gap:8px}
+
+.adminp{border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 20px}.adminp h2{margin:0 0 8px;font-size:18px}
+.adminp .arow{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line)}.adminp .arow.col{display:block}
+.adminp p{margin:4px 0 0;max-width:62ch}.alist{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px}.alist li{display:flex;align-items:center;gap:10px}.alist li>span:not(.ini){flex:1}.alist em{font-style:normal;font-size:13px;color:var(--muted)}
+.btn.sm{min-height:34px;padding:0 12px;font-size:13.5px}
+.sw{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:4px 12px 4px 4px;background:transparent;color:var(--ink);font:inherit;font-weight:600;cursor:pointer;min-height:36px}
+.sw span{width:38px;height:22px;border-radius:999px;background:#c9cfdc;position:relative;transition:background .2s}.sw span::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .2s}
+.sw.on span{background:var(--ok)}.sw.on span::after{transform:translateX(16px)}
+
+.thist{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}.tchip{display:inline-flex;gap:6px;align-items:center;padding:4px 10px;border:1px solid var(--line);border-radius:999px;font-size:13.5px}.tchip.off{border-color:var(--brand)}.tchip em{font-style:normal;color:var(--muted);font-size:12px}
+.dlt{font-size:12.5px;font-weight:700;color:var(--muted);padding:1px 6px;border-radius:6px;background:color-mix(in srgb,var(--muted) 12%,transparent)}.dlt.up{color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,transparent)}.dlt.dn{color:#c2410c;background:color-mix(in srgb,#c2410c 12%,transparent)}
+.cmpsel{align-items:center;margin:0 0 12px}.cmpsel select{font:inherit;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:transparent;color:inherit;margin-left:4px}
+.card.cmp h3{font-size:16px;margin:0 0 8px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.cmpcols{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:760px){.cmpcols{grid-template-columns:1fr}}
+.detail{margin-top:8px;padding:10px 12px;border-left:3px solid var(--brand);background:color-mix(in srgb,var(--brand) 6%,transparent);border-radius:0 10px 10px 0}.detail p{margin:4px 0}
+.detailbox .lede2{font-size:16.5px;font-weight:600;margin:4px 0 10px}
+.retrynote{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0;border-color:var(--brand)}.retrynote span{flex:1;min-width:200px}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
 <body>
 <div class="shell">
@@ -352,7 +385,7 @@ pre,.scroll{overflow-x:auto}
 <a href="#archive" data-v="archive" class="dk"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9M10 13h4"/></svg><span class="full">Archive</span><span class="short">Archive</span></a>
 <a href="#new" data-v="new" class="dk"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><span class="full">Extra drill</span><span class="short">Extra</span></a>
 </nav>
-<div class="sidefoot"><div class="aichip" id="aichip"></div><a class="me" id="me" href="#profile"></a></div>
+<div class="sidefoot"><a class="d3s" id="d3side" href="#today" hidden></a><div class="aichip" id="aichip"></div><a class="me" id="me" href="#profile"></a></div>
 </aside>
 <div>
 <div id="note" class="note" hidden></div>
@@ -412,7 +445,7 @@ const MS=[
  {id:'streak14',name:'Unstoppable',desc:'Reach a 14-day streak.',goal:14,val:s=>s.bestStreak,icon:'star',reward:['color','midnight']}];
 const rewardLabel=r=>r[0]==='icon'?(r[1]==='check3'?'Checklist':r[1][0].toUpperCase()+r[1].slice(1))+' icon':r[0]==='color'?({gold:'Gold',midnight:'Midnight',sunset:'Sunset'}[r[1]]||r[1])+' colour':FRAMES[r[1]]+' frame';
 
-const S={db:null,user:null,uid:null,sample:null,ai:'checking',canWrite:true,drills:{},days:{},subs:{},members:{},loaded:false,cur:null,draft:null,touched:false,grading:null,armed:false,
+const S={cmp:{},tries:{},retry:{},pend:{},cfg:{dailyGen:true},adm:{owner:'',admins:[]},db:null,user:null,uid:null,sample:null,ai:'checking',canWrite:true,drills:{},days:{},subs:{},members:{},loaded:false,cur:null,draft:null,touched:false,grading:null,armed:false,
  tab:'r',wall:null,lb:-1,decks:{},csubs:{},localCS:{},cIdx:{},cAuto:false,flipped:{},justFlipped:'',stage:{},prac:{},fits:{},fsubs:{},localFS:{},fIdx:{},fAuto:false,fgen:{busy:false,err:'',other:false},fbusy:false,ferr:'',world:null,cgen:{busy:false,err:'',other:false},showRev:false,
  cal:{y:new Date().getFullYear(),m:new Date().getMonth()},gen:{busy:false,auto:false,prompt:'',industry:'',module:'',depth:'std',err:'',status:'',ctl:null},joinErr:'',prefill:{name:'',email:''},lock:null,autoTried:false,cache:new Map()};
 const app=$('#app'),note=$('#note');
@@ -470,9 +503,21 @@ function calc(src){const s=String(src).replace(/\s+/g,'').replace(/\*\*/g,'^');l
 const CALC={name:'calc',description:'Evaluate an arithmetic expression exactly. Supports numbers, + - * / ^ and parentheses. Use it for every number in the drill.',
  inputSchema:{type:'object',properties:{expr:{type:'string'}},required:['expr']},execute:inp=>({result:Math.round(calc(inp&&inp.expr)*1e6)/1e6})};
 function aiFail(e){if(e&&e.code==='not_granted'){S.ai='blocked';renderAI()}}
+function fixJSON(t){t=String(t||'').replace(/```(?:json)?/gi,'');const a=t.indexOf('{'),b=t.lastIndexOf('}');if(a<0||b<a)return null;t=t.slice(a,b+1);
+ try{return JSON.parse(t)}catch(e){}
+ // repair: escape stray quotes and raw newlines inside strings, drop trailing commas
+ let o='',ins=false;for(let i=0;i<t.length;i++){const c=t[i];
+  if(ins){if(c==='\\'){o+=c+(t[i+1]||'');i++;continue}
+   if(c==='"'){let j=i+1;while(j<t.length&&/\s/.test(t[j]))j++;const n=t[j];if(n===undefined||n===','||n===':'||n==='}'||n===']'){ins=false;o+=c}else o+='\\"';continue}
+   if(c==='\n'){o+='\\n';continue}if(c==='\r'||c==='\t'){o+=' ';continue}o+=c}
+  else{if(c==='"')ins=true;o+=c}}
+ o=o.replace(/,\s*([}\]])/g,'$1');try{return JSON.parse(o)}catch(e){return null}}
 async function askJSON(input,opts){
- try{if(typeof S.sample.json==='function'){try{return await S.sample.json(input,opts)}catch(e){if(e&&(e.name==='AbortError'||(e.code&&e.code!=='invalid_json'&&e.code!=='parse_error')))throw e}}
-  const r=await S.sample(input,opts);const t=r.text||'';const a=t.indexOf('{'),b=t.lastIndexOf('}');if(a<0||b<a)throw{message:'Claude did not return valid JSON. Try again.'};S.ai='ready';renderAI();return JSON.parse(t.slice(a,b+1))}
+ if(MAN){if(MAN.mode==='cap'){MAN.ps.push(input);return{}}const k=String(input).startsWith(EXTRACT)?'extract':'grade';return MAN.ans[k]||{}}
+ try{const r=await S.sample(input,opts);S.ai='ready';renderAI();let v=fixJSON(r.text);if(v)return v;
+  const o=Object.assign({},opts);delete o.tools;delete o.onText;
+  const r2=await S.sample('The text below was meant to be one valid JSON object but it has syntax errors'+(r.truncated?' and was cut off; close every open string, array and object so it is complete':'')+'. Return ONLY the corrected JSON, with the same content: escape any double quotes inside strings, no comments, no trailing commas.\n\n'+String(r.text||'').slice(0,60000),Object.assign(o,{modelTier:'default',cache:false}));
+  v=fixJSON(r2.text);if(v)return v;throw{message:'Claude returned broken JSON twice. Try again.'}}
  catch(e){aiFail(e);throw e}}
 
 /* ---------- data helpers ---------- */
@@ -564,7 +609,7 @@ function answerCard(date,i,j,st){const cards=deckOf(date);if(!cards||!cards[i])r
  if(prac)S.prac[date]=s;else{s.at=new Date().toISOString();S.localCS[date]=s;S.csubs[csKey(date,S.uid)]=s;S.cache.clear();const snap=clone(s);if(S.db&&S.uid)csSave=csSave.then(()=>S.db.doc('cardsubs/'+csKey(date,S.uid)).set(snap)).catch(()=>{})}
  app.innerHTML=viewCards(date)}
 function flagCard(date,i){const s=myCS(date);if(!s)return;const n=clone(s);n.flags=Array.from(new Set([...(n.flags||[]),i]));S.localCS[date]=n;S.csubs[csKey(date,S.uid)]=n;if(S.db&&S.uid)csSave=csSave.then(()=>S.db.doc('cardsubs/'+csKey(date,S.uid)).set(n)).catch(()=>{});app.innerHTML=viewCards(date)}
-async function autoCards(){if(S.cAuto||!S.loaded||!S.sample||!S.db||!S.uid||S.decks[today()]||S.cgen.busy||S.ai==='blocked')return;S.cAuto=true;
+async function autoCards(){if(!on('genCards')||S.cAuto||!S.loaded||!S.sample||!S.db||!S.uid||S.decks[today()]||S.cgen.busy||S.ai==='blocked')return;S.cAuto=true;
  try{const l=await S.db.doc('locks/cards-'+today()).acquire({holder:S.uid,ttlMs:180000});if(!l.acquired){S.cgen.other=true;if(cv().v==='cards')app.innerHTML=viewCards(today());return}}catch(e){return}genCards()}
 async function genCards(){if(S.cgen.busy)return;if(!S.sample){S.cgen.err='Flashcards are written by Claude. Open this page signed in on claude.ai.';app.innerHTML=viewCards(today());return}
  S.cgen={busy:true,err:'',other:false};delete S.prac[today()];if(cv().v==='cards')app.innerHTML=viewCards(today());
@@ -609,14 +654,14 @@ async function guessFit(date,i,raw){const cards=fitOf(date);if(!cards||!cards[i]
  if(s.rev[i]||s.g[i].length>=FIT_TRIES)return;if(s.g[i].some(x=>x.c===k)){S.ferr='You already tried '+k+'.';app.innerHTML=viewFit(date);return}
  S.ferr='';const idx=card.ranking.findIndex(r=>r.c===k);let entry;
  if(idx>=0){const r=card.ranking[idx];entry={c:k,s:r.s,w:r.why,r:idx+1}}
- else if(S.sample){S.fbusy=true;app.innerHTML=viewFit(date);
+ else if(S.sample&&on('fitAI')){S.fbusy=true;app.innerHTML=viewFit(date);
   try{const r=await askJSON(FIT_SCORE+'\n\nDATA:\n'+JSON.stringify({case:card.prompt,need:card.need,industry:card.industry,criteria:card.criteria,ranking:card.ranking.map(x=>x.c+' '+x.s),guess:k}),{modelTier:'default'})||{};
    const top20=card.ranking[card.ranking.length-1].s;entry={c:k,s:Math.max(0,Math.min(top20,Math.round(Number(r.score)||0))),w:String(r.why||'Outside the top contenders.'),r:0}}
   catch(e){entry={c:k,s:Math.min(15,card.ranking[card.ranking.length-1].s),w:'Outside the top 20 contenders for this case.',r:0}}S.fbusy=false}
  else entry={c:k,s:Math.min(15,card.ranking[card.ranking.length-1].s),w:'Outside the top 20 contenders for this case.',r:0};
  s.g[i].push(entry);if(s.g[i].length>=FIT_TRIES||entry.r===1)s.rev[i]=true;saveFS(date,s);app.innerHTML=viewFit(date);const el=$('#fitguess');if(el&&!s.rev[i])el.focus()}
 function revealFit(date,i){const cards=fitOf(date);if(!cards)return;let s=vFS(date,S.uid);s=s?clone(s):{date,uid:S.uid||'',ver:fver(date),g:cards.map(()=>[]),rev:cards.map(()=>false)};s.rev[i]=true;saveFS(date,s);app.innerHTML=viewFit(date)}
-async function autoFit(){if(S.fAuto||!S.loaded||!S.sample||!S.db||!S.uid||S.fits[today()]||S.fgen.busy||S.ai==='blocked')return;S.fAuto=true;
+async function autoFit(){if(!on('genFit')||S.fAuto||!S.loaded||!S.sample||!S.db||!S.uid||S.fits[today()]||S.fgen.busy||S.ai==='blocked')return;S.fAuto=true;
  try{const l=await S.db.doc('locks/fit-'+today()).acquire({holder:S.uid,ttlMs:240000});if(!l.acquired){S.fgen.other=true;if(cv().v==='fit')app.innerHTML=viewFit(today());return}}catch(e){return}genFit()}
 async function genFit(){if(S.fgen.busy)return;if(!S.sample){S.fgen.err='GTM Fit cards are written by Claude. Open this page signed in on claude.ai.';app.innerHTML=viewFit(today());return}
  S.fgen={busy:true,err:'',other:false};if(cv().v==='fit')app.innerHTML=viewFit(today());
@@ -665,12 +710,9 @@ async function gradeR(d,a){const data={overview:d.overview,goals:d.goals,task:d.
   pitch:{score:has(a.pitch)?cl(r.pitch&&r.pitch.score,20):0,feedback:str_(r.pitch&&r.pitch.feedback),better:str_(r.pitch&&r.pitch.better)},overall:ov(r)}}
 function progress(d,a,p){let n=0,t=0;if(p==='q'){a.vm.forEach(x=>{t++;if(x!=null)n++});t++;if(a.sm.trim())n++;if(!a.skipLong&&d.longMath.kpis.length){t++;if(a.lm.trim())n++}}else{a.bs.forEach(x=>{t++;if(String(x).trim())n++});t++;if(a.pitch.trim())n++}return[n,t]}
 function trySubmit(){const d=drill(S.cur);if(!d||S.grading)return;const[n,t]=progress(d,S.draft,S.tab);if(n<t&&!S.armed){S.armed=true;updateBar();return}submit(S.cur,S.tab)}
-async function submit(id,p){const d=drill(id),a=clone(S.draft);if(!d)return;
- if(p==='r'&&!S.sample){flash('Brainstorm + Rec is scored by Claude. Open this page signed in on claude.ai and allow Claude when asked.');return}
- S.grading=id+p;updateBar();const before=S.uid?stats(S.uid).got.slice():[];
- const lmOn=!a.skipLong&&d.longMath.kpis.length>0,start=a[p+'Start'],date=dailyDate(id);let sub;
- try{if(p==='q'){let ex=null,fb=null,err='';
-   if(S.sample){const r=await Promise.allSettled([extract(d,a,lmOn),gradeQ(d,a,lmOn)]);if(r.some(x=>x.status==='rejected'&&x.reason&&x.reason.code==='rate_limited'))throw{code:'rate_limited'};
+async function buildSub(d,a,p){const lmOn=!a.skipLong&&d.longMath.kpis.length>0;let sub;
+ {if(p==='q'){let ex=null,fb=null,err='';
+   if(S.sample||MAN){const r=await Promise.allSettled([extract(d,a,lmOn),gradeQ(d,a,lmOn)]);if(r.some(x=>x.status==='rejected'&&x.reason&&x.reason.code==='rate_limited'))throw{code:'rate_limited'};
     ex=r[0].status==='fulfilled'?r[0].value:null;fb=r[1].status==='fulfilled'?r[1].value:null;if(!ex)err='Your math numbers could not be read, so KPIs were not checked. ';if(!fb)err+='Interpretation was not scored.'}
    else err='KPIs and interpretation need Claude to read your paragraphs; only verbal math was scored.';
    const mk=marks(d,a,ex,lmOn),objT=d.verbal.length+(ex?mk.kt:0),objC=mk.vc+(ex?mk.kc:0),im=10+(lmOn?10:0),is=fb?fb.sm.score+fb.lm.score:0,op=objT?objC/objT:0;
@@ -678,7 +720,16 @@ async function submit(id,p){const d=drill(id),a=clone(S.draft);if(!d)return;
     answers:{vm:a.vm,sm:a.sm,lm:lmOn?a.lm:'',skipLong:!lmOn}}}
   else{const fb=await gradeR(d,a),s=fb.brainstorm.reduce((x,b)=>x+b.score,0)+fb.pitch.score,m=10*d.brainstorm.length+20;
    sub={part:'r',total:Math.round(100*s/m),feedback:fb,sec:{rec:[s,m]},answers:{bs:a.bs,pitch:a.pitch}}}}
+ return sub}
+async function submit(id,p){const d=drill(id),a=clone(S.draft);if(!d)return;
+ if(p==='r'&&S.retry[id]&&mySub(id,'r')){if(!S.sample){openGM(id,p,a);return}S.grading=id+p;updateBar();try{const sub=await buildSub(d,a,p);await storeRetry(id,a,sub,true)}catch(e){S.grading=null;updateBar();flash(e&&e.code==='rate_limited'?'Claude is rate-limited right now. Try again in a minute.':(e&&e.message)||'Grading failed. Try again.')}return}
+ if(!S.sample){openGM(id,p,a);return}
+ S.grading=id+p;updateBar();const before=S.uid?stats(S.uid).got.slice():[];
+ const start=a[p+'Start'],date=dailyDate(id);let sub;
+ try{sub=await buildSub(d,a,p)}
  catch(e){S.grading=null;updateBar();flash(e&&e.code==='rate_limited'?'Claude is rate-limited right now. Wait a minute, then submit again.':e&&e.code==='not_granted'?'Claude access is off for this page. Use "Allow Claude" in the sidebar, then submit again.':'Scoring failed. Try again in a moment.');return}
+ await storeSub(id,p,a,sub,before)}
+async function storeSub(id,p,a,sub,before){before=before||(S.uid?stats(S.uid).got.slice():[]);const start=a[p+'Start'],date=dailyDate(id);
  Object.assign(sub,{v:3,drillId:id,uid:S.uid||'',date:date||'',daily:!!date,secs:start?Math.round((Date.now()-start)/1000):0,at:new Date().toISOString()});
  const k=subKey(id,S.uid,p);S.subs[k]=Object.assign({local:true},sub);S.grading=null;S.armed=false;S.cache.clear();
  if(S.db&&S.uid){try{await S.db.doc('subs/'+k).set(sub)}catch(e){flash(e&&e.code==='quota_exceeded'?'The team store is full; ask the owner to clear old drills.':'Your score is shown here but could not be saved to the team board. Ask the page owner to invite your email as an Editor in the share menu.')}}
@@ -686,13 +737,142 @@ async function submit(id,p){const d=drill(id),a=clone(S.draft);if(!d)return;
  if(fresh.length)flash('Milestone unlocked: '+fresh.map(m=>m.name+' (reward: '+rewardLabel(m.reward)+')').join(', ')+'. Customize your look in your profile.','',true);
  route(true);const el=document.getElementById('tabs');if(el)el.scrollIntoView()}
 
+
+
+/* ---------- grade with your own Claude (copy prompt, paste reply) ---------- */
+let MAN=null;
+async function manualPrompt(d,a,p){MAN={mode:'cap',ps:[]};try{await buildSub(d,a,p)}catch(e){}const ps=MAN.ps;MAN=null;
+ const head='You are grading a JDCW case-competition practice drill. Follow the instructions exactly and reply with ONLY one JSON object in a single code block, nothing else.\n\n';
+ if(p==='r')return head+ps[0];
+ const ex=ps.find(x=>String(x).startsWith(EXTRACT)),gr=ps.find(x=>!String(x).startsWith(EXTRACT));
+ return head+'There are two tasks. Return {"extract": <the JSON for task 1>, "grade": <the JSON for task 2>}.\n\n=== TASK 1 ===\n'+ex+'\n\n=== TASK 2 ===\n'+gr}
+function parseReply(t){return fixJSON(t)}
+async function openGM(id,p,a){const d=drill(id);if(!d)return;S.gm={id,p,a,prompt:await manualPrompt(d,a,p)};
+ let el=$('#gm');if(!el){el=document.createElement('div');el.id='gm';document.body.appendChild(el)}
+ el.innerHTML=`<div class="gmbox" role="dialog" aria-modal="true" aria-labelledby="gmh"><h2 id="gmh">Grade with your Claude</h2>
+ <p class="small">This account can't run Claude inside the page, so grade it in your own Claude chat. It takes about 30 seconds and uses your account.</p>
+ <ol class="gmsteps"><li><button class="btn" data-act="gmcopy">1. Copy the grading prompt</button></li>
+ <li><a class="btn ghost" href="https://claude.ai/new" target="_blank" rel="noopener">2. Open a new Claude chat</a> and paste it in</li>
+ <li>3. Copy Claude's whole reply and paste it here:<textarea id="gmreply" rows="5" placeholder="Paste Claude's reply (the JSON) here"></textarea></li></ol>
+ <textarea id="gmprompt" rows="3" readonly hidden aria-label="Grading prompt"></textarea>
+ <p class="err small" id="gmerr" hidden></p>
+ <div class="row"><button class="btn" data-act="gmapply">Submit my score</button>${(on('autoGrade')||on('tabGrade'))&&!(p==='r'&&S.retry[id]&&mySub(id,'r'))?'<button class="btn ghost" data-act="gmqueue">Send to the auto-grader</button>':''}<button class="btn ghost" data-act="gmclose">Cancel</button></div></div>`;
+ el.hidden=false;const b=el.querySelector('[data-act=gmcopy]');if(b)b.focus()}
+function closeGM(){const el=$('#gm');if(el)el.hidden=true;S.gm=null}
+async function gmCopy(btn){const g=S.gm;if(!g)return;try{await navigator.clipboard.writeText(g.prompt);btn.textContent='Copied ✓ Now paste it into Claude'}catch(e){const t=$('#gmprompt');t.hidden=false;t.value=g.prompt;t.focus();t.select();btn.textContent='Select all in the box below and copy'}}
+async function gmApply(){const g=S.gm;if(!g)return;const err=$('#gmerr'),r=parseReply($('#gmreply').value);const bad=m=>{err.hidden=false;err.textContent=m};
+ if(!r)return bad('That doesn\'t look like Claude\'s JSON reply. Paste the whole reply, including the { and }.');
+ if(g.p==='q'&&!(r.extract||r.grade))return bad('The reply is missing "extract" and "grade". Paste the full reply.');
+ if(g.p==='r'&&!(r.brainstorm||r.pitch))return bad('The reply is missing the brainstorm scores. Paste the full reply.');
+ const d=drill(g.id);MAN={mode:'ans',ans:g.p==='q'?{extract:r.extract||{},grade:r.grade||{}}:{grade:r}};let sub;try{sub=await buildSub(d,g.a,g.p)}catch(e){MAN=null;return bad('Could not read the scores. Try pasting again.')}MAN=null;
+ sub.selfGraded=true;closeGM();if(g.p==='r'&&S.retry[g.id]&&mySub(g.id,'r'))await storeRetry(g.id,g.a,sub,false);else await storeSub(g.id,g.p,g.a,sub)}
+
+
+/* ---------- admin ---------- */
+const isOwner=()=>!!S.uid&&S.adm.owner===S.uid,isAdmin=()=>!!S.uid&&(isOwner()||(S.adm.admins||[]).includes(S.uid));
+const on=k=>S.cfg[k]!==false;
+const SWITCHES=[['dailyGen','Daily drill','Writes the day\'s case drill each morning (scheduled before 7 AM, or the first teammate to open the page).'],
+ ['genCards','Daily flashcards','Writes the day\'s flashcard deck.'],['genFit','Daily GTM Fit','Writes the day\'s 5 GTM Fit cases.'],
+ ['autoGrade','Hourly auto-grader','Scheduled task that grades queued answers every hour, 7 AM to 11 PM, on the owner\'s Claude.'],
+ ['tabGrade','Background grading in open tabs','Anyone with Claude who has Drill Room open quietly grades teammates\' queued answers on their own Claude.'],
+ ['fitAI','AI scoring for off-list Fit guesses','Scores GTM Fit guesses outside the top 20. Off: they get a fixed low score.'],
+ ['regen','"New deck" / "New cases" buttons','Lets anyone regenerate today\'s flashcards or Fit cases for everyone.'],
+ ['extra','Extra drill generator','The Extra drill page and Surprise me button.'],['coach','Ask the coach','The coach box under each drill.']];
+function adminPanel(){if(!isAdmin())return '';const mem=memberList(),nOn=SWITCHES.filter(s=>on(s[0])).length;
+ return `<section class="adminp"><h2>Admin · Claude usage</h2><p class="small muted">Everything below runs Claude automatically or on demand. Grading your own submissions always stays on.${S.cfg.by?' Last changed by '+esc(nameOf(S.cfg.by))+' '+esc(ago(S.cfg.at))+'.':''}</p>
+ <div class="row" style="margin:10px 0 4px"><button class="btn ghost sm" data-act="swall" data-v="0">Turn all off</button><button class="btn ghost sm" data-act="swall" data-v="1">Turn all on</button><span class="small muted" style="align-self:center">${nOn}/${SWITCHES.length} on</span></div>
+ ${SWITCHES.map(([k,l,d])=>`<div class="arow"><div><b>${esc(l)}</b><p class="small muted">${esc(d)}</p></div><button class="sw${on(k)?' on':''}" role="switch" aria-checked="${on(k)}" aria-label="${esc(l)}" data-act="gentoggle" data-k="${k}"><span></span>${on(k)?'On':'Off'}</button></div>`).join('')}
+ ${isOwner()?`<div class="arow col"><b>Admins</b><p class="small muted">Admins can change these switches. Only you (the owner) can add or remove admins.</p><ul class="alist">${mem.map(m=>{const a=m.uid===S.adm.owner?'owner':(S.adm.admins||[]).includes(m.uid);return `<li>${av(m.uid,'sm')}<span>${esc(m.name)}</span>${a==='owner'?'<em>Owner</em>':`<button class="btn ghost sm" data-act="admtoggle" data-u="${esc(m.uid)}">${a?'Remove admin':'Make admin'}</button>`}</li>`}).join('')}</ul></div>`:''}</section>`}
+async function setSwitches(patch){if(!isAdmin()||!S.db)return;const v=Object.assign({},S.cfg,patch,{by:S.uid,at:new Date().toISOString()});const old=S.cfg;S.cfg=v;route(true);
+ try{await S.db.doc('settings/app').set(v)}catch(e){S.cfg=old;route(true);flash('Could not change the setting.')}}
+async function admToggle(u){if(!isOwner()||!S.db)return;const cur=new Set(S.adm.admins||[]);cur.has(u)?cur.delete(u):cur.add(u);const v={owner:S.adm.owner,admins:[...cur]};
+ try{await S.db.doc('config/admins').set(v);S.adm=v;route(true)}catch(e){flash('Only the owner can change admins.')}}
+
+
+/* ---------- retries: Brainstorm + Rec "Try again" with comparison ---------- */
+const DETAIL_R=`You are a demanding JDCW International Business case coach giving detailed feedback on a student's RETRY of a case drill.
+You get the case, the model answers, the student's PREVIOUS attempt (answers, scores, judge feedback) and their NEW attempt (answers, scores).
+Compare the two attempts item by item. Be specific: quote or name the exact idea, number, structure or tactic that changed. Do not repeat generic advice. Tie every point to the case facts, the goals and the model answer.
+Return ONLY JSON:
+{"headline":"one sentence: the single biggest change between attempts and whether it moved the answer closer to a winning recommendation",
+ "improved":["3-5 specific things the new attempt does better than the previous one"],
+ "still_missing":["3-5 specific things the model answer has that the new attempt still lacks (an entry mode, a deal term, a stakeholder, a number, a risk mitigation)"],
+ "pitch":{"change":"better|same|worse","what_changed":"1-2 sentences","still_missing":"1-2 sentences","rewrite":"a stronger version of the student's own pitch opening in 2-3 sentences, keeping their direction but fixing the gaps"},
+ "items":[{"change":"better|same|worse","what_changed":"1 sentence","still_missing":"1 sentence","push_further":"one concrete tactic or framing that would take this to 9-10/10"}],
+ "next":["3 habits to practise on the next drill, each one line"]}
+"items" has exactly one entry per brainstorm, in order. If an answer is blank, say so plainly.`;
+async function tryLoad(id){if(S.tries[id]||!S.db||!S.uid)return;S.tries[id]={attempts:[],loading:true};
+ try{const s=await S.db.collection('data/users/'+S.uid).doc('tries_'+id).get();const v=s.exists?s.data():null;S.tries[id]={attempts:Array.isArray(v&&v.attempts)?v.attempts:[]}}catch(e){S.tries[id]={attempts:[]}}
+ if(S.cur===id&&cv().v==='drill')route(true)}
+function attemptsOf(id){const m=mySub(id,'r');if(!m)return[];const one={n:1,total:m.total,sec:m.sec,feedback:m.feedback,answers:m.answers,at:m.at,official:true};
+ return [one].concat(((S.tries[id]||{}).attempts||[]).map((x,i)=>Object.assign({n:i+2},x)))}
+function startRetry(id){const d=drill(id),at=attemptsOf(id);if(!d||!at.length)return;const last=at[at.length-1];
+ ensureDraft(id,d);S.retry[id]=true;S.draft=merge(blank(d),last.answers);S.draft.rStart=Date.now();S.armed=false;S.tab='r';route(true);
+ const el=$('#s-pitch');if(el)el.scrollIntoView({behavior:'smooth'})}
+async function detailR(d,prev,next){const data={case:{overview:d.overview,goals:d.goals,task:d.task,modelRecommendation:d.recommendation},
+  brainstorm:d.brainstorm.map((b,i)=>({ask:b.company+' ('+b.country+'): '+b.ask,model:b.model,previous:{answer:(prev.answers.bs||[])[i]||'',score:((prev.feedback||{}).brainstorm||[])[i]&&prev.feedback.brainstorm[i].score,feedback:((prev.feedback||{}).brainstorm||[])[i]&&prev.feedback.brainstorm[i].feedback},
+   new:{answer:(next.answers.bs||[])[i]||'',score:((next.feedback||{}).brainstorm||[])[i]&&next.feedback.brainstorm[i].score}})),
+  pitch:{previous:{answer:prev.answers.pitch||'',score:prev.feedback&&prev.feedback.pitch&&prev.feedback.pitch.score,feedback:prev.feedback&&prev.feedback.pitch&&prev.feedback.pitch.feedback},new:{answer:next.answers.pitch||'',score:next.feedback&&next.feedback.pitch&&next.feedback.pitch.score}},
+  totals:{previous:prev.total,new:next.total}};
+ const r=await askJSON(DETAIL_R+'\n\nDATA:\n'+JSON.stringify(data),{modelTier:'complex'})||{};const L=x=>Array.isArray(x)?x.map(str_).filter(Boolean).slice(0,6):[];const ch=x=>['better','same','worse'].includes(x)?x:'same';
+ return{headline:str_(r.headline),improved:L(r.improved),still_missing:L(r.still_missing),next:L(r.next),
+  pitch:{change:ch(r.pitch&&r.pitch.change),what_changed:str_(r.pitch&&r.pitch.what_changed),still_missing:str_(r.pitch&&r.pitch.still_missing),rewrite:str_(r.pitch&&r.pitch.rewrite)},
+  items:d.brainstorm.map((_,i)=>{const x=(r.items||[])[i]||{};return{change:ch(x.change),what_changed:str_(x.what_changed),still_missing:str_(x.still_missing),push_further:str_(x.push_further)}})}}
+async function storeRetry(id,a,sub,useAI){const d=drill(id);const at=attemptsOf(id),prev=at[at.length-1];
+ const rec={total:sub.total,sec:sub.sec,feedback:sub.feedback,answers:sub.answers,secs:a.rStart?Math.round((Date.now()-a.rStart)/1000):0,at:new Date().toISOString(),detail:null};
+ if(useAI&&S.sample){S.grading=id+'r';updateBar();const b=$('#submit');if(b)b.textContent='Comparing with your last attempt…';try{rec.detail=await detailR(d,prev,rec)}catch(e){rec.detailErr=e&&e.code==='rate_limited'?'Claude is rate-limited, so the detailed comparison was skipped.':'The detailed comparison could not be written this time.'}}
+ const t=S.tries[id]||{attempts:[]};t.attempts=(t.attempts||[]).concat([rec]).slice(-49);S.tries[id]=t;S.retry[id]=false;S.grading=null;S.armed=false;S.cmp[id]=null;
+ if(S.db&&S.uid){try{await S.db.collection('data/users/'+S.uid).doc('tries_'+id).set({drillId:id,attempts:t.attempts})}catch(e){flash('Your attempt is shown here but could not be saved.')}}
+ route(true);const el=$('#s-tries');if(el)el.scrollIntoView({behavior:'smooth'});
+ flash('Attempt '+(t.attempts.length+1)+': '+rec.total+'/100 ('+(rec.total-prev.total>=0?'+':'')+(rec.total-prev.total)+' vs last). Your official score stays attempt 1.','',true)}
+const dlt=(a,b)=>{const v=(Number(a)||0)-(Number(b)||0);return `<span class="dlt ${v>0?'up':v<0?'dn':''}">${v>0?'+':''}${v}</span>`};
+const chg=c=>c==='better'?'<span class="dlt up">Better</span>':c==='worse'?'<span class="dlt dn">Worse</span>':'<span class="dlt">Same</span>';
+function secTries(id){const d=drill(id),at=attemptsOf(id);if(!d||!at.length)return '';tryLoad(id);
+ const tryBtn=`<button class="btn" data-act="retry" data-id="${esc(id)}">${at.length>1?'Try again (attempt '+(at.length+1)+')':'Try again'}</button>`;
+ if(at.length<2)return `<section class="sec" id="s-tries"><h2>Try again</h2><p class="sub">Redo the pitch and brainstorms starting from your answers. Each new attempt is graded, compared side by side with the one before, and gets a detailed coaching breakdown. Your official score stays attempt 1.</p><div class="row">${tryBtn}</div></section>`;
+ const sel=S.cmp[id]||[at.length-2,at.length-1],A=at[sel[0]],B=at[sel[1]],fa=A.feedback||{},fb=B.feedback||{},D=B.detail;
+ const pick=(w,v)=>`<label class="small">${w} <select data-act="cmpsel" data-id="${esc(id)}" data-w="${w==='Compare'?0:1}">${at.map((x,i)=>`<option value="${i}"${i===v?' selected':''}>Attempt ${x.n} · ${esc(x.total)}</option>`).join('')}</select></label>`;
+ const sc=(f,i)=>i<0?(f.pitch&&f.pitch.score):(f.brainstorm&&f.brainstorm[i]&&f.brainstorm[i].score);
+ const row=(title,i,max,det)=>`<article class="card cmp"><h3>${esc(title)} <span class="small muted">${esc(sc(fa,i)??'–')} → ${esc(sc(fb,i)??'–')}/${max}</span> ${dlt(sc(fb,i),sc(fa,i))}${det?' '+chg(det.change):''}</h3>
+  <div class="cmpcols"><div><p class="small muted">Attempt ${A.n}</p>${mine(i<0?(A.answers||{}).pitch:((A.answers||{}).bs||[])[i])}</div><div><p class="small muted">Attempt ${B.n}</p>${mine(i<0?(B.answers||{}).pitch:((B.answers||{}).bs||[])[i])}</div></div>
+  ${fbBlock(i<0?fb.pitch:(fb.brainstorm||[])[i],max)}
+  ${det&&(det.what_changed||det.still_missing||det.push_further||det.rewrite)?`<div class="detail">${det.what_changed?`<p><b>What changed:</b> ${esc(det.what_changed)}</p>`:''}${det.still_missing?`<p><b>Still missing:</b> ${esc(det.still_missing)}</p>`:''}${det.push_further?`<p><b>Push it to 10/10:</b> ${esc(det.push_further)}</p>`:''}${det.rewrite?`<p><b>Stronger opening:</b> ${esc(det.rewrite)}</p>`:''}</div>`:''}</article>`;
+ const hist=at.map((x,i)=>`<span class="tchip${x.official?' off':''}">#${x.n} <b>${esc(x.total)}</b>${i?dlt(x.total,at[i-1].total):''}${x.official?' <em>official</em>':''}</span>`).join('');
+ const det=D&&sel[1]===sel[0]+1?D:null;
+ return `<section class="sec" id="s-tries"><h2>Attempts</h2><p class="sub">Your official score is attempt 1. Retries are practice: compare any two side by side.</p>
+ <div class="thist">${hist}</div><div class="row cmpsel">${pick('Compare',sel[0])}${pick('with',sel[1])}${tryBtn}</div>
+ <div class="card result"><div><div class="big">${esc(B.total)}<small>/100</small></div><p class="muted small">Attempt ${B.n} vs ${A.n}: ${dlt(B.total,A.total)}</p></div><div>
+ ${meterRow('Attempt '+A.n,(A.sec&&A.sec.rec||[0,70])[0],(A.sec&&A.sec.rec||[0,70])[1])}${meterRow('Attempt '+B.n,(B.sec&&B.sec.rec||[0,70])[0],(B.sec&&B.sec.rec||[0,70])[1],'acc')}</div></div>
+ ${det?`<div class="card detailbox"><p class="kick" style="color:var(--muted)">Detailed coaching · attempt ${B.n}</p>${det.headline?`<p class="lede2">${esc(det.headline)}</p>`:''}<div class="cols">${det.improved.length?`<div><b class="small">Improved</b><ul>${det.improved.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}${det.still_missing.length?`<div><b class="small">Still missing vs the model</b><ul>${det.still_missing.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}</div>${det.next.length?`<b class="small">Practise next</b><ul>${det.next.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</div>`
+  :B.detailErr&&sel[1]===sel[0]+1?`<p class="small muted">${esc(B.detailErr)}</p>`:sel[1]!==sel[0]+1?'<p class="small muted">Detailed coaching compares each attempt with the one right before it. Pick back-to-back attempts to see it.</p>':''}
+ ${row('Your pitch',-1,20,det&&det.pitch)}${d.brainstorm.map((b,i)=>row('Brainstorm '+(i+1)+' · '+b.company,i,10,det&&det.items[i])).join('')}
+ </section>`}
+
+/* ---------- teammate grading: people without Claude access queue, anyone with Claude grades ---------- */
+const pendKey=(id,uid,p)=>subKey(id,uid,p);
+const myPend=(id,p)=>{const x=S.pend[pendKey(id,S.uid,p)];return x&&!x.done?x:null};
+async function queueGrade(id,p,a){if(!S.db||!S.uid){flash('Register first so your answers can be saved for grading.');return}
+ const job={id,p,uid:S.uid,answers:a,date:dailyDate(id)||'',start:a[p+'Start']||0,at:new Date().toISOString(),done:false};
+ S.pend[pendKey(id,S.uid,p)]=job;updateBar();
+ try{await S.db.doc('pending/'+pendKey(id,S.uid,p)).set(job);flash('Submitted to the auto-grader. It runs every hour from 7 AM to 11 PM Pacific (or sooner if a teammate with Claude has Drill Room open). Your score appears on the board then.','',true)}
+ catch(e){delete S.pend[pendKey(id,S.uid,p)];updateBar();flash('Could not save your answers. Check your connection and try again.')}}
+let gradingQ=false;
+async function processPending(){if(!on('tabGrade')||gradingQ||!S.sample||!S.db||!S.uid||!S.loaded||S.ai==='blocked')return;
+ const job=Object.entries(S.pend).find(([k,j])=>j&&!j.done&&j.uid&&drill(j.id)&&!getSub(j.id,j.uid,j.p));if(!job)return;
+ const[k,j]=job;gradingQ=true;
+ try{const l=await S.db.doc('locks/grade-'+k).acquire({holder:S.uid,ttlMs:180000});if(!l.acquired){gradingQ=false;return}
+  const d=drill(j.id),a=merge(blank(d),j.answers||{});const sub=await buildSub(d,a,j.p);
+  Object.assign(sub,{v:3,drillId:j.id,uid:j.uid,date:j.date||'',daily:!!j.date,secs:j.start?Math.max(0,Math.round((Date.parse(j.at)-j.start)/1000)):0,at:j.at,gradedBy:S.uid});
+  await S.db.doc('subs/'+k).set(sub);await S.db.doc('pending/'+k).set(Object.assign({},j,{done:true,gradedBy:S.uid}))}
+ catch(e){}gradingQ=false;setTimeout(processPending,1500)}
+
 /* ---------- generator ---------- */
 async function claimToday(id){const t=today();if(S.days[t]||!S.db)return;const ref=S.db.doc('days/'+t);
  try{const l=await ref.acquire({holder:S.uid||'anon',ttlMs:5000});if(!l.acquired)return;const s=await ref.get();if(!s.exists||!(s.data()||{}).drillId){const v={drillId:id,by:S.uid||'',at:new Date().toISOString()};await ref.set(v);S.days[t]=v}}catch(e){}}
 function autoPick(){const recent=Object.values(S.drills).sort((a,b)=>String(b.createdAt).localeCompare(String(a.createdAt))).slice(0,8).map(x=>String(x.industry||'').toLowerCase());
  const n=Math.floor(Date.now()/864e5);const ind=INDUSTRIES.map((_,i)=>INDUSTRIES[(n+i)%INDUSTRIES.length]).find(x=>!recent.some(r=>r.includes(x.split(' ')[0].toLowerCase())))||INDUSTRIES[n%INDUSTRIES.length];
  return{industry:ind,module:MODULES[n%MODULES.length]}}
-async function autoGen(){if(S.autoTried||!S.loaded||!S.sample||!S.db||!S.uid||S.days[today()]||S.gen.busy||S.ai==='blocked')return;S.autoTried=true;
+async function autoGen(){if(!on('dailyGen')||S.autoTried||!S.loaded||!S.sample||!S.db||!S.uid||S.days[today()]||S.gen.busy||S.ai==='blocked')return;S.autoTried=true;
  const ref=S.db.doc('locks/gen-'+today());
  try{const l=await ref.acquire({holder:S.uid,ttlMs:300000});if(!l.acquired){checkLock();return}await ref.set({by:S.uid,at:new Date().toISOString()});}catch(e){return}
  const p=autoPick();Object.assign(S.gen,{prompt:'',industry:p.industry,module:p.module,depth:'std'});generate(true)}
@@ -729,7 +909,7 @@ async function copyClaude(btn){const t=claudePrompt(S.cur,S.tab);try{await navig
 async function connectAI(){if(!S.sample){flash('Open this page signed in on claude.ai to use your Claude here.');return}S.ai='checking';renderAI();
  try{await S.sample('Reply with the single word OK.',{modelTier:'quick',cache:false});S.ai='ready';flash('Claude is connected. Drills, scoring and the coach now run on your Claude.','',true);autoGen()}catch(e){S.ai=e&&e.code==='not_granted'?'blocked':'ready';if(S.ai==='blocked')flash('Claude access was declined for this page. Try again and choose Allow when asked.')}renderAI()}
 function renderAI(){const el=$('#aichip');const st=!S.sample?'off':S.ai;el.className='aichip '+(st==='ready'?'ready':st==='checking'?'':'off');
- el.innerHTML=st==='off'?'<i></i><span>AI off: open on claude.ai</span>':st==='blocked'?'<i></i><span>Claude not allowed</span><button data-act="connect">Allow Claude</button>':st==='checking'?'<i></i><span>AI: your Claude</span><button data-act="connect">Connect</button>':'<i></i><span>AI runs on your Claude</span>'}
+ el.innerHTML=st==='off'?'<i></i><span>Grading via your Claude chat</span>':st==='blocked'?'<i></i><span>Claude not allowed</span><button data-act="connect">Allow Claude</button>':st==='checking'?'<i></i><span>AI: your Claude</span><button data-act="connect">Connect</button>':'<i></i><span>AI runs on your Claude</span>'}
 async function saveMember(){const f=$('#joinform');if(!f)return;const v=n=>{const e=f.elements[n];return e?String(e.value||'').trim():''};const name=v('name'),email=v('email'),role=v('role');
  if(!name){S.joinErr='Add your name.';renderJoinErr();return}if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){S.joinErr='Add a valid email.';renderJoinErr();return}
  if(!S.db||!S.uid){S.joinErr='Open this page signed in on claude.ai to register.';renderJoinErr();return}
@@ -789,7 +969,7 @@ function teamCard(id){const ids=[...new Set(memberList().map(m=>m.uid).concat(su
  return `<h3>Team board</h3>${rows.length?`<ol>${rows.map(x=>`<li>${av(x.uid,'sm')}<span class="nm">${esc(nameOf(x.uid))}</span><span class="pill${x.q?' on':''}">Q ${x.q?esc(x.q.total):'–'}</span><span class="pill${x.r?' on':''}">R ${x.r?esc(x.r.total):'–'}</span></li>`).join('')}</ol>`:'<p class="muted">No one has registered yet.</p>'}<p class="small muted">Q is Quant, R is Brainstorm + Rec. Answers unlock after you submit that part.</p>`}
 function hero(d,id,date){const label=date?(date===today()?'Today\'s drill':'Daily drill')+' · '+fmtDate(date):'Extra drill';
  const chips=[d.company&&d.year?d.company+', '+d.year:d.company,d.country,d.industry,d.module].filter(Boolean);
- return `<section class="hero ph"><div class="wrap hgrid"><div><p class="kick">${esc(label)}</p><h1>${esc(d.title)}</h1><p class="chips light">${chips.map(x=>`<span>${esc(x)}</span>`).join('')}</p>${!date&&!S.days[today()]&&S.db?`<button class="btn light" data-act="maketoday" data-id="${esc(id)}">Make this today's drill</button>`:''}</div><aside class="teamcard" id="teamcard">${teamCard(id)}</aside></div>${date===today()?heroBg(0):heroBg(0,d.country||d.title)}</section>${date===today()?d3Strip():''}`}
+ return `<section class="hero ph"><div class="wrap hgrid"><div><p class="kick">${esc(label)}</p><h1>${esc(d.title)}</h1><p class="chips light">${chips.map(x=>`<span>${esc(x)}</span>`).join('')}</p>${!date&&!S.days[today()]&&S.db?`<button class="btn light" data-act="maketoday" data-id="${esc(id)}">Make this today's drill</button>`:''}</div><aside class="teamcard" id="teamcard">${teamCard(id)}</aside></div>${date===today()?heroBg(0):heroBg(0,d.country||d.title)}</section>`}
 const fbBlock=(f,max)=>f&&(f.feedback||f.score)?`<div class="fb"><span class="sc">${esc(f.score)}/${max}</span><p>${esc(f.feedback)}</p>${f.better?`<p class="better">Stronger: ${esc(f.better)}</p>`:''}</div>`:'';
 const mine=t=>`<p class="mine">${String(t||'').trim()?esc(t):'<span class="muted">No answer</span>'}</p>`;
 function insight(t){const i=String(t).indexOf(':');return i>0&&i<40?`<div><b>${esc(t.slice(0,i))}</b>${esc(t.slice(i+1).trim())}</div>`:`<div>${esc(t)}</div>`}
@@ -816,13 +996,13 @@ function results(m){const f=m.feedback,s=m.sec||{},q=m.part==='q';return `<secti
  ${m.aiErr?`<p class="small muted">${esc(m.aiErr)}</p>`:''}
  ${f&&f.overall?`<div class="cols"><div><b class="small">Strengths</b><ul>${f.overall.strengths.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div><b class="small">Fix next time</b><ul>${f.overall.fixes.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>`:''}</div></div></section>`}
 function secTeam(id,p){const s=subsFor(id,p).filter(x=>x.uid!==S.uid);return `<section class="sec" id="s-team"><h2>Team answers</h2>${s.length?s.map(x=>{const a=x.answers||{};return `<details class="card"><summary>${av(x.uid,'sm')}<span>${esc(nameOf(x.uid))}</span><b>${esc(x.total)}</b></summary>${p==='r'?`<p class="small muted">Pitch</p>${mine(a.pitch)}${(a.bs||[]).map((t,i)=>`<p class="small muted">Brainstorm ${i+1}</p>${mine(t)}`).join('')}`:`<p class="small muted">Short math</p>${mine(a.sm)}${x.lmOn?`<p class="small muted">Long math</p>${mine(a.lm)}`:''}`}</details>`}).join(''):'<p class="muted">Nobody else has submitted this part yet.</p>'}</section>`}
-function secCoach(id){return `<section class="sec" id="s-coach"><h2>Ask the coach</h2><p class="sub">Runs on your Claude. Ask why an answer is right, how a structure works, or how to tighten your pitch.</p><textarea id="coachq" rows="3" placeholder="e.g. Why is a deal-contingent forward better than an FX option here?"></textarea><div class="row"><button class="btn" data-act="coach" data-id="${esc(id)}">Ask</button></div><div id="coachout" class="coachout"></div></section>`}
+function secCoach(id){if(!on('coach'))return '';return `<section class="sec" id="s-coach"><h2>Ask the coach</h2><p class="sub">Runs on your Claude. Ask why an answer is right, how a structure works, or how to tighten your pitch.</p><textarea id="coachq" rows="3" placeholder="e.g. Why is a deal-contingent forward better than an FX option here?"></textarea><div class="row"><button class="btn" data-act="coach" data-id="${esc(id)}">Ask</button></div><div id="coachout" class="coachout"></div></section>`}
 function bar(){return `<div class="bar"><div class="wrap"><div class="grow"><span id="prog"></span><span id="clock" class="muted"></span></div><button class="btn" id="submit" data-act="submit">Submit ${S.tab==='q'?'Quant':'Recs'}</button></div></div>`}
 function updateBar(){const p=$('#prog'),b=$('#submit');const d=S.cur&&drill(S.cur);if(d&&S.draft)['q','r'].forEach(x=>{const e=$('#tabst-'+x);if(e&&!mySub(S.cur,x)){const[n,t]=progress(d,S.draft,x);if(n)e.textContent=n+'/'+t+' answered'}});
  if(!p||!S.draft||!d)return;const[n,t]=progress(d,S.draft,S.tab);p.innerHTML=`<b>${n}/${t}</b>&nbsp;answered`;
- if(S.grading){b.disabled=true;b.textContent='Scoring… your Claude is reading';b.className='btn'}else{b.disabled=false;b.textContent=S.armed?'Submit anyway? '+(t-n)+' left':'Submit '+(S.tab==='q'?'Quant':'Recs');b.className=S.armed?'btn warn':'btn'}}
+ if(S.grading){b.disabled=true;b.textContent='Scoring… your Claude is reading';b.className='btn'}else if(myPend(S.cur,S.tab)){b.disabled=true;b.textContent='Queued for the auto-grader (runs hourly)';b.className='btn'}else{b.disabled=false;b.textContent=S.armed?'Submit anyway? '+(t-n)+' left':'Submit '+(S.tab==='q'?'Quant':'Recs');b.className=S.armed?'btn warn':'btn'}}
 function viewDrill(id){const d=drill(id);if(!d)return S.loaded?`<section class="band"><div class="wrap"><h1>Drill not found</h1><p class="lede">It may have been removed. <a href="#archive">Browse the archive</a>.</p></div></section>`:loading();
- const p=S.tab,m=mySub(id,p),done=!!m;ensureDraft(id,d);const a=done?merge(blank(d),m.answers):S.draft,f=done?m.feedback:null,ex=done?m.extract:null;
+ const p=S.tab,m=mySub(id,p),rt=p==='r'&&!!m&&!!S.retry[id],done=!!m&&!rt;ensureDraft(id,d);const a=done?merge(blank(d),m.answers):S.draft,f=done?m.feedback:null,ex=done?m.extract:null;
  const lmOn=done?!!m.lmOn:!a.skipLong,mk=done&&p==='q'?marks(d,a,ex,lmOn):{sm:[],lm:[]};const bothDone=mySub(id,'q')&&mySub(id,'r');
  const jumps=p==='q'?[['s-vm','Verbal math'],['s-sm','Short math'],['s-lm','Long math']]:[['s-pitch','Your pitch'],['s-bs','Brainstorm']];
  const body=p==='q'?secVm(d,a,done)+secMath('sm','Short math','About 10 minutes. Answer in one paragraph; each KPI within 2% counts.',d.shortMath,a,done,mk,ex,f,lmOn)+secMath('lm','Long math','About 30 minutes in Excel. Each KPI builds on the ones before it; write up the result in one paragraph.',d.longMath,a,done,mk,ex,f,lmOn)
@@ -830,8 +1010,9 @@ function viewDrill(id){const d=drill(id);if(!d)return S.loaded?`<section class="
  return hero(d,id,dailyDate(id))+`<main class="wrap">${secOverview(d,!bothDone)}<div class="tabs" id="tabs" role="tablist">${tabBtn(id,d,'r')}${tabBtn(id,d,'q')}</div>
  <div class="tooling"><span class="muted">${p==='q'?'Scored 70% on verbal math + KPIs, 30% on interpretation.':'Scored by your Claude: brainstorms 10 each, pitch 20.'}</span><button class="btn ghost" data-act="copyai">Copy for your Claude</button><a class="btn ghost" href="https://claude.ai/new" target="_blank" rel="noopener">Open Claude</a></div>
  <textarea id="copybox" rows="4" hidden aria-label="Drill prompt to copy"></textarea>
- <div class="jump">${(done?[['s-res','Score']]:[]).concat(jumps).map(([k,v])=>`<button data-act="jump" data-to="${k}">${v}</button>`).join('')}</div>
- ${done?results(m):''}${body}${done?secTeam(id,p)+secCoach(id):''}</main>${done?'':bar()}`}
+ <div class="jump">${(done?[['s-res','Score']].concat(p==='r'&&attemptsOf(id).length>1?[['s-tries','Attempts']]:[]):[]).concat(jumps).map(([k,v])=>`<button data-act="jump" data-to="${k}">${v}</button>`).join('')}</div>
+ ${rt?`<div class="card retrynote"><b>Attempt ${attemptsOf(id).length+1}</b><span class="muted small">Starting from your last answers. Edit anything, then submit to compare. Your official score stays attempt 1.</span><button class="btn ghost sm" data-act="retrycancel" data-id="${esc(id)}">Cancel</button><button class="btn ghost sm" data-act="retryclear" data-id="${esc(id)}">Start blank</button></div>`:''}
+ ${done?results(m)+(p==='r'?secTries(id):''):''}${body}${done?secTeam(id,p)+secCoach(id):''}</main>${done?'':bar()}`}
 const loading=()=>`<section class="hero"><div class="wrap hgrid"><div><p class="kick">Loading</p><div class="skel" style="width:70%;height:40px"></div><div class="skel" style="width:45%"></div></div></div>${GLOBE}</section>`;
 
 /* ---------- other views ---------- */
@@ -844,14 +1025,14 @@ function genBox(){const g=S.gen;return `<textarea id="genp" rows="3" placeholder
 function chip(gr,x,on){return `<button class="chip${on?' on':''}" data-chip="${gr}" data-v="${esc(x)}" aria-pressed="${on}" ${S.gen.busy?'disabled':''}>${esc(x)}</button>`}
 function renderGen(){const b=$('#genbox');if(b)b.innerHTML=genBox();const a=$('#autogen');if(a)a.innerHTML=autoBox()}
 function viewGen(){const has=!!S.days[today()];return `<section class="band soft"><div class="wrap"><h1>Extra drill</h1><p class="lede">${has?'A new daily drill is generated automatically each day. Use this for extra practice on any case, industry or skill; it goes to the archive.':'Today\'s daily drill hasn\'t been generated yet, so the first drill you make here becomes today\'s.'}</p><div id="genbox" style="max-width:900px">${genBox()}</div></div></section>`}
-function autoBox(){const g=S.gen;if(g.busy&&g.auto)return `<p><span class="spin"></span>&nbsp; Your Claude is writing today's drill (${esc(g.industry)}, ${esc(g.module)}). <span class="genstatus">${esc(g.status)}</span></p><p class="small">You can stay on this page; it opens automatically when it's ready.</p>`;
+function autoBox(){const g=S.gen;if(S.cfg.dailyGen===false&&!g.busy)return `<p>Daily generation is paused by an admin. Use <a href="#new" style="color:inherit;text-decoration:underline">Extra drill</a> to make one yourself.</p>`;if(g.busy&&g.auto)return `<p><span class="spin"></span>&nbsp; Your Claude is writing today's drill (${esc(g.industry)}, ${esc(g.module)}). <span class="genstatus">${esc(g.status)}</span></p><p class="small">You can stay on this page; it opens automatically when it's ready.</p>`;
  if(S.lock)return `<p><span class="spin"></span>&nbsp; ${esc(nameOf(S.lock.by))}'s Claude is writing today's drill right now. It will appear here automatically, usually within 1–3 minutes.</p>`;
  if(!S.sample)return `<p>Today's drill is generated automatically by the first teammate who opens Drill Room on claude.ai.</p>`;
  if(S.ai==='blocked')return `<p>Claude access is off for this page, so today's drill can't be generated. Use "Allow Claude" in the sidebar.</p>`;
  return `<p>Today's drill is generated automatically when someone opens this page.</p><button class="btn light" data-act="autogo">Generate today's drill now</button>${g.err?`<p>${esc(g.err)}</p>`:''}`}
 function viewToday(){if(!S.loaded)return loading();const v=S.days[today()],id=v&&v.drillId;if(id&&S.drills[id])return viewDrill(id);
  setTimeout(()=>{checkLock();autoGen()},0);
- return `<section class="hero ph"><div class="wrap hgrid"><div><p class="kick">${esc(fmtDate(today()))}</p><h1>Today's drill is on its way.</h1><div id="autogen">${autoBox()}</div></div><aside class="teamcard"><h3>How it works</h3><p class="small">A new drill is generated every day on a rotating industry and module. It has two parts you can do separately: <b>Quant</b> (verbal math, short math, long math) and <b>Brainstorm + Rec</b>. Each part is scored out of 100 and tracked on the calendar.</p></aside></div>${heroBg(0)}</section>${d3Strip()}`}
+ return `<section class="hero ph"><div class="wrap hgrid"><div><p class="kick">${esc(fmtDate(today()))}</p><h1>Today's drill is on its way.</h1><div id="autogen">${autoBox()}</div></div><aside class="teamcard"><h3>How it works</h3><p class="small">A new drill is generated every day on a rotating industry and module. It has two parts you can do separately: <b>Quant</b> (verbal math, short math, long math) and <b>Brainstorm + Rec</b>. Each part is scored out of 100 and tracked on the calendar.</p></aside></div>${heroBg(0)}</section>`}
 function viewArchive(){const items=Object.entries(S.drills).sort((a,b)=>String(b[1].createdAt).localeCompare(String(a[1].createdAt)));
  return `<section class="band soft"><div class="wrap"><h1>Drill archive</h1><p class="lede">${items.length} drill${items.length===1?'':'s'}. Daily drills show their date; the rest are extra practice.</p><a class="btn" href="#new">Make an extra drill</a></div></section><main class="wrap"><div class="list">${items.length?items.map(([id,x])=>{const dt=dailyDate(id),q=mySub(id,'q'),r=mySub(id,'r');return `<a class="row-card" href="#d-${esc(id)}"><div><b>${esc(x.title)}</b><span class="muted small">${esc([x.industry,x.module].filter(Boolean).join(' · '))}</span></div><div class="rt">${dt?`<span class="tag">Daily · ${esc(fmtDate(dt))}</span>`:'<span class="tag ghost">Extra</span>'}<span class="pill${q?' on':''}">Q ${q?esc(q.total):'–'}</span><span class="pill${r?' on':''}">R ${r?esc(r.total):'–'}</span></div></a>`}).join(''):`<p class="empty">${S.loaded?'No drills yet.':'Loading…'}</p>`}</div></main>`}
 function spark(v){if(v.length<2)return '<p class="small muted" style="margin:8px 0 0">Trend appears after 2 daily drills.</p>';const mx=200,pts=v.map((y,i)=>(i*100/(v.length-1)).toFixed(1)+','+(38-y*36/mx).toFixed(1)).join(' ');return `<svg class="spark" viewBox="0 0 100 40" preserveAspectRatio="none" role="img" aria-label="Daily points trend"><polyline points="${pts}"/></svg>`}
@@ -887,7 +1068,7 @@ function cardTeam(date){const subs=csFor(date),ids=[...new Set(memberList().map(
 function whyNots(c){const r=c.options.map((o,j)=>j!==c.answer&&c.whyNot[j]?`<li><b style="display:inline">${esc(o)}:</b> ${esc(c.whyNot[j])}</li>`:'').join('');return r?`<ul class="small" style="margin:8px 0 0;padding-left:1.1em">${r}</ul>`:''}
 const STG=['Part 1','Go deeper','Final call'];
 function viewCards(date){date=date||today();const mix=date==='mix';if(!mix&&!S.loaded&&!S.decks[date])return loading();if(mix&&!S.mixC)startMix('c');const isToday=date===today(),cards=deckOf(date);
- const head=`<section class="hero ph"><div class="wrap hgrid"><div>${placeTag()}<p class="kick">${mix?'Flashcards · Review mix':(isToday?'Daily flashcards':'Flashcards')+' · '+esc(fmtDate(date))}</p><h1>${mix?'Every card you\'ve seen, shuffled.':isToday?'Three-stage cards.':'Past deck.'}</h1><p>${mix?`${cards?cards.length:0} cards from your past decks in random order. Practice only: your daily scores don't change.`:'Real companies, real strategic calls. Make the call, then the card flips deeper (the city, the target, the structure), then to the final call: what has to be true for it to work.'}</p><div class="mixbar" style="justify-content:flex-start"><button class="btn light" data-act="cmix">${mix?'Reshuffle':'Shuffle all past cards'}</button>${mix?'<a class="btn light" href="#cards" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.6)">Back to today</a>':''}</div></div>${mix?'':cardTeam(date)}</div>${heroBg(1)}</section>${mix?'':d3Strip()}`;
+ const head=`<section class="hero ph"><div class="wrap hgrid"><div>${placeTag()}<p class="kick">${mix?'Flashcards · Review mix':(isToday?'Daily flashcards':'Flashcards')+' · '+esc(fmtDate(date))}</p><h1>${mix?'Every card you\'ve seen, shuffled.':isToday?'Three-stage cards.':'Past deck.'}</h1><p>${mix?`${cards?cards.length:0} cards from your past decks in random order. Practice only: your daily scores don't change.`:'Real companies, real strategic calls. Make the call, then the card flips deeper (the city, the target, the structure), then to the final call: what has to be true for it to work.'}</p><div class="mixbar" style="justify-content:flex-start"><button class="btn light" data-act="cmix">${mix?'Reshuffle':'Shuffle all past cards'}</button>${mix?'<a class="btn light" href="#cards" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.6)">Back to today</a>':''}</div></div>${mix?'':cardTeam(date)}</div>${heroBg(1)}</section>`;
  if(mix&&!cards)return head+`<main class="wrap"><p class="empty">No past cards yet. Finish a daily deck and it joins the review pool.</p></main>`;
  const spin=t=>`<p><span class="spin" style="border-color:var(--line);border-top-color:var(--brand)"></span>&nbsp; ${t}</p>`;
  if(!cards){if(!isToday)return head+`<main class="wrap"><p class="empty">No deck was made on this day.</p></main>`;setTimeout(autoCards,0);const g=S.cgen;
@@ -922,7 +1103,7 @@ function fitTeam(date){const subs=fsFor(date),ids=[...new Set(memberList().map(m
  return `<h3>Team on today's GTM Fit</h3><ol>${ids.map(uid=>({uid,x:vFS(date,uid)})).sort((a,b)=>((b.x&&b.x.score)||0)-((a.x&&a.x.score)||0)).map(({uid,x})=>`<li>${av(uid,'sm')}<span class="nm">${esc(nameOf(uid))}</span><span class="pill${x&&x.done?' on':''}">${x?esc(x.score)+(n?'/'+n:'')+(x.done?'':' · in progress'):'–'}</span></li>`).join('')}</ol>`}
 function viewFit(date){date=date||today();const mix=date==='fmix';if(!mix&&!S.loaded&&!S.fits[date])return loading();if(mix&&!S.mixF)startMix('f');const isToday=date===today(),cards=fitOf(date);
  const head=mix?`<section class="hero ph"><div class="wrap hgrid"><div>${placeTag()}<p class="kick">GTM Fit · Review mix</p><h1>Every case you've seen, shuffled.</h1><p>${cards?cards.length:0} past cases in random order with fresh tries. Practice only: your daily scores don't change.</p><div class="mixbar" style="justify-content:flex-start"><button class="btn light" data-act="fmix">Reshuffle</button><a class="btn light" href="#fit" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.6)">Back to today</a></div></div></div>${heroBg(2)}</section>`
- :`<section class="hero ph"><div class="wrap hgrid"><div>${placeTag()}<p class="kick">GTM Fit · ${esc(fmtDate(date))}</p><h1>Where should they go?</h1><p>Five Canadian companies with a go-to-market call to make: a market, a supplier, an office or a plant. Name a country and get a fit score from 0 to 100, five tries per card. Fit is judged as of today on Canadian trade agreements, trade ties, ease of doing business, political risk and industry fit. Then the top list and heat map unlock.</p><div class="mixbar" style="justify-content:flex-start"><button class="btn light" data-act="fmix">Shuffle all past cases</button></div></div><aside class="teamcard" id="fitteam">${fitTeam(date)}</aside></div>${heroBg(2)}</section>${d3Strip()}`;
+ :`<section class="hero ph"><div class="wrap hgrid"><div>${placeTag()}<p class="kick">GTM Fit · ${esc(fmtDate(date))}</p><h1>Where should they go?</h1><p>Five Canadian companies with a go-to-market call to make: a market, a supplier, an office or a plant. Name a country and get a fit score from 0 to 100, five tries per card. Fit is judged as of today on Canadian trade agreements, trade ties, ease of doing business, political risk and industry fit. Then the top list and heat map unlock.</p><div class="mixbar" style="justify-content:flex-start"><button class="btn light" data-act="fmix">Shuffle all past cases</button></div></div><aside class="teamcard" id="fitteam">${fitTeam(date)}</aside></div>${heroBg(2)}</section>`;
  if(mix&&!cards)return head+`<main class="wrap"><p class="empty">No past cases yet. Finish a daily GTM Fit and it joins the review pool.</p></main>`;
  const spin=t=>`<p><span class="spin" style="border-color:var(--line);border-top-color:var(--brand)"></span>&nbsp; ${t}</p>`;
  if(!cards){if(!isToday)return head+`<main class="wrap"><p class="empty">No GTM Fit cards were made on this day.</p></main>`;setTimeout(autoFit,0);const g=S.fgen;
@@ -951,7 +1132,7 @@ function viewTeam(){const mem=memberList(),dm=dailyMap(),tv=S.days[today()],tid=
  <div class="polaroids">${S.wall.map((x,i)=>`<button class="pol" style="--r:${x.r}deg" data-act="photo" data-i="${i}" aria-label="Open team photo ${i+1}"><img src="img/${x.p}.jpg" alt="Team photo ${i+1}" loading="lazy"></button>`).join('')}</div>
  <div class="wallbar"><button class="btn light" data-act="shuffle">Shuffle the wall</button><button class="btn light" data-act="invite">Copy invite link</button></div><p class="small" style="text-align:center;margin:10px auto 0;max-width:56ch;opacity:.9">The link only opens for people you've invited by email in the Share menu on claude.ai. Invite teammates as Editors so they can sign up and save scores. They sign in with that same email, open the link, allow Claude, and add it to their home screen.</p>
  <div class="tiles"><div class="tile"><b>${mem.length}</b><span>Members</span></div><div class="tile"><b>${dm.size}</b><span>Daily drills so far</span></div><div class="tile"><b>${tid?mem.filter(m=>did(m.uid,'q')).length+' / '+mem.filter(m=>did(m.uid,'r')).length:'—'}</b><span>Quant / Rec done today</span></div><div class="tile"><b>${teamAvg??'—'}</b><span>Team average per part</span></div></div></div>${GLOBE}</section>
- <main class="wrap wide"><div class="people">${mem.length?mem.map((m,i)=>{const s=all[i],l=look(m.uid);return `<article class="person"><header>${av(m.uid,'lg')}<div><b>${esc(m.name)}${m.uid===S.uid?' (you)':''}</b>${l.title?`<span class="ttl">${esc(l.title)}</span>`:''}<span>${esc(m.role||'Team member')}</span><span>${esc(m.email)}</span></div></header>
+ <main class="wrap wide">${adminPanel()}<div class="people">${mem.length?mem.map((m,i)=>{const s=all[i],l=look(m.uid);return `<article class="person"><header>${av(m.uid,'lg')}<div><b>${esc(m.name)}${m.uid===S.uid?' (you)':''}</b>${l.title?`<span class="ttl">${esc(l.title)}</span>`:''}<span>${esc(m.role||'Team member')}</span><span>${esc(m.email)}</span></div></header>
  <div class="pstats"><div><b>${s.qAvg??'—'}</b><span>Quant avg</span></div><div><b>${s.rAvg??'—'}</b><span>Rec avg</span></div><div><b>${s.days}/${s.D}</b><span>Days</span></div><div><b>${s.streak}</b><span>Streak</span></div></div>
  ${meterRow('Participation',s.days,s.D)}${meterRow('Verbal math',s.vm[0],s.vm[1])}${meterRow('Math KPIs',s.kpi[0],s.kpi[1],'ok')}${meterRow('Recs',s.rec[0],s.rec[1],'acc')}${meterRow('Flashcards',s.cards[0],s.cards[1],'ok')}
  ${spark(s.trend)}${badgeRow(s)}<p class="small muted" style="margin:8px 0 0">${s.got.length}/${MS.length} milestones · ${s.champs} daily award${s.champs===1?'':'s'} · last active ${esc(ago(s.last))} · today: ${did(m.uid,'q')?'Q ✓':'Q –'} ${did(m.uid,'r')?'R ✓':'R –'}</p>${m.uid===S.uid?'<p style="margin:8px 0 0"><a href="#profile">Edit profile and look</a></p>':''}</article>`}).join(''):'<p class="empty">Nobody has registered yet.</p>'}</div></main>`}
@@ -980,12 +1161,20 @@ addEventListener('keydown',e=>{if(S.lb<0){const c=cv();if(c.v!=='cards'||/INPUT|
  if(/^[1-4]$/.test(e.key)){const bt=$$('[data-act=cans]:not(:disabled)')[+e.key-1];if(bt)bt.click()}else if(e.key==='Enter'||e.key==='ArrowRight'){const nb=$('[data-act=cstage]')||$('[data-act=cnext]');if(nb)nb.click()}return}if(e.key==='Escape')closeLB();else if(e.key==='ArrowRight')openLB(S.lb+1);else if(e.key==='ArrowLeft')openLB(S.lb-1)});
 function renderMe(){const el=$('#me');const m=S.members[S.uid];if(!m){el.innerHTML='';el.hidden=true;return}el.hidden=false;const l=look(m.uid);el.innerHTML=`${av(m.uid)}<div><b>${esc(m.name)}</b><span class="e">${esc(l.title||m.email)}</span></div>`}
 
+
+function renderD3(){const el=$('#d3side');if(!el)return;if(!S.uid||!S.members[S.uid]||!S.loaded){el.hidden=true;return}const d=daily3(S.uid),n=(d.today?1:0)+(d.cards?1:0)+(d.fit?1:0),st=stats(S.uid),sk=st.tripleStreak;
+ const it=(k,l,h)=>`<li class="${d[k]?'on':''}" data-h="${h}"><i>${d[k]?'✓':''}</i>${l}</li>`;const nx=!d.today?'#today':!d.cards?'#cards':!d.fit?'#fit':'#awards';
+ const h=`<div class="d3t"><span>Today ${n}/3</span><span class="d3k">🔥 ${sk}</span></div><ul>${it('today','Drill (Quant or Rec)')}${it('cards','Flashcards')}${it('fit','GTM Fit')}</ul><span class="d3m">${n===3?'✓':''}${n}/3 · 🔥${sk}</span>`;
+ el.hidden=false;el.href=nx;el.title=n===3?'All 3 done today':'Next: '+(nx==='#today'?'today\'s drill':nx==='#cards'?'flashcards':'GTM Fit');if(el.innerHTML!==h)el.innerHTML=h}
+new MutationObserver(()=>renderD3()).observe(document.getElementById('app'),{childList:true});
+
+window.__DR={GEN,CARDS_GEN,FIT_GEN,EXTRACT,normalize,normCard,normFit,giveaway,stagesOf,INDUSTRIES,MODULES,manualPrompt,buildSub,parseReply,blank,merge,setMAN:x=>{MAN=x}};
 /* ---------- routing ---------- */
 let viewKey='';
 function cv(){const h=location.hash.slice(1);if(S.db&&S.uid&&S.loaded&&!S.members[S.uid])return{v:'profile'};if(['new','archive','board','team','profile','awards','cards','fit'].includes(h))return{v:h};if(h==='fmix')return{v:'fit',date:'fmix'};if(h==='cmix')return{v:'cards',date:'mix'};if(/^f-\d{4}-\d{2}-\d{2}$/.test(h))return{v:'fit',date:h.slice(2)};if(/^c-\d{4}-\d{2}-\d{2}$/.test(h))return{v:'cards',date:h.slice(2)};
  if(/^[qr]-/.test(h)){S.tab=h[0];return{v:'drill',id:h.slice(2)}}if(h.startsWith('d-'))return{v:'drill',id:h.slice(2)};const t=S.days[today()];return{v:'today',id:t&&S.drills[t.drillId]?t.drillId:null}}
 function route(force){S.cache.clear();const c=cv(),k=[c.v,c.id||c.date||'',S.tab,c.id&&mySub(c.id,'q')?1:0,c.id&&mySub(c.id,'r')?1:0,c.id&&S.drills[c.id]?1:0,S.loaded?1:0].join('|');
- $$('.nav a').forEach(a=>a.dataset.v===c.v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));renderMe();renderAI();
+ $$('.nav a').forEach(a=>a.dataset.v===c.v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));renderMe();renderAI();renderD3();
  if(!force&&k===viewKey){live(c);return}viewKey=k;
  app.innerHTML=c.v==='new'?viewGen():c.v==='archive'?viewArchive():c.v==='board'?viewBoard():c.v==='team'?viewTeam():c.v==='awards'?viewAwards():c.v==='cards'?viewCards(c.date):c.v==='fit'?viewFit(c.date):c.v==='profile'?viewProfile():c.v==='drill'?viewDrill(c.id):viewToday();updateBar()}
 function live(c){if(c.v==='fit'){const t=$('#fitteam');if(t)t.innerHTML=fitTeam(c.date||today());const d=c.date||today();if(!$('#fitform')&&!S.fbusy&&fitOf(d)&&!$('.fitform'))app.innerHTML=viewFit(d);else if(!fitOf(d)&&S.fits[d])app.innerHTML=viewFit(d)}else if(c.v==='cards'){if(S.lb<0)app.innerHTML=viewCards(c.date)}else if(['archive','board','team','awards'].includes(c.v))app.innerHTML=c.v==='archive'?viewArchive():c.v==='board'?viewBoard():c.v==='team'?viewTeam():viewAwards();
@@ -994,16 +1183,20 @@ function live(c){if(c.v==='fit'){const t=$('#fitteam');if(t)t.innerHTML=fitTeam(
 /* ---------- events ---------- */
 function onField(e){const t=e.target;if(t.id==='genp'){S.gen.prompt=t.value;return}if(t.closest('#joinform')){previewLook();return}const k=t.dataset.k;if(!k||!S.draft||t.disabled)return;
  if(k==='vm')S.draft.vm[+t.dataset.i]=+t.value;else if(k==='bs')S.draft.bs[+t.dataset.i]=t.value;else if(k==='skip'){S.draft.skipLong=t.checked;const s=$('#s-lm');if(s)s.classList.toggle('skipped',t.checked)}else S.draft[k]=t.value;touch(QK.includes(k)?'q':'r')}
-app.addEventListener('input',onField);app.addEventListener('change',onField);
+app.addEventListener('input',onField);app.addEventListener('change',onField);app.addEventListener('change',e=>{const t=e.target;if(t&&t.dataset&&t.dataset.act==='cmpsel'){const id=t.dataset.id,at=attemptsOf(id),cur=S.cmp[id]||[at.length-2,at.length-1];cur[Number(t.dataset.w)]=Number(t.value);S.cmp[id]=cur.slice();route(true);const el=$('#s-tries');if(el)el.scrollIntoView()}});
 app.addEventListener('submit',e=>{if(e.target.id==='joinform'){e.preventDefault();saveMember()}else if(e.target.id==='fitform'){e.preventDefault();const v=e.target.elements.g.value;guessFit(cv().date||today(),+e.target.dataset.i,v)}});
 document.addEventListener('click',e=>{if(e.target.id==='lb'){closeLB();return}const b=e.target.closest('[data-chip],[data-act]');if(!b||b.disabled)return;
  if(b.dataset.chip){const g=S.gen,v=b.dataset.v;if(b.dataset.chip==='ind')g.industry=g.industry===v?'':v;else if(b.dataset.chip==='mod')g.module=g.module===v?'':v;else g.depth=v==='Extra technical'?'tech':'std';renderGen();return}
  const a=b.dataset.act;
+ const gate={gen:'extra',surprise:'extra',gencards:'genCards',regencards:'regen',regenfit:'regen',coach:'coach'}[a];if(gate&&!on(gate)){flash('An admin has turned this off to save Claude usage.');return}
  if(a==='gen')generate(false);else if(a==='surprise'){Object.assign(S.gen,{prompt:'',industry:'',module:''});generate(false)}else if(a==='cancel'){if(S.gen.ctl)S.gen.ctl.abort()}
  else if(a==='photo')openLB(+b.dataset.i);else if(a==='lbprev')openLB(S.lb-1);else if(a==='lbnext')openLB(S.lb+1);else if(a==='lbclose')closeLB();
  else if(a==='shuffle'){S.wall=S.wall.map(x=>({p:x.p,r:Math.round(Math.random()*12-6),k:Math.random()})).sort((x,y)=>x.k-y.k);app.innerHTML=viewTeam()}
  else if(a==='cmix'){startMix('c');if(location.hash!=='#cmix')location.hash='cmix';else app.innerHTML=viewCards('mix');scrollTo(0,0)}
  else if(a==='fmix'){startMix('f');if(location.hash!=='#fmix')location.hash='fmix';else app.innerHTML=viewFit('fmix');scrollTo(0,0)}
+ else if(a==='gmcopy')gmCopy(b);else if(a==='gmapply')gmApply();else if(a==='gmclose')closeGM();else if(a==='gmqueue'){const g=S.gm;closeGM();if(g)queueGrade(g.id,g.p,g.a)}
+ else if(a==='gentoggle'){const k=b.dataset.k;setSwitches({[k]:!on(k)})}else if(a==='swall'){const v=b.dataset.v==='1';setSwitches(Object.fromEntries(SWITCHES.map(s=>[s[0],v])))}else if(a==='admtoggle')admToggle(b.dataset.u);
+ else if(a==='retry')startRetry(b.dataset.id);else if(a==='retrycancel'){S.retry[b.dataset.id]=false;route(true)}else if(a==='retryclear'){const d=drill(b.dataset.id);if(d){S.draft=blank(d);S.draft.rStart=Date.now();route(true)}}
  else if(a==='cans'){answerCard(cv().date||today(),+b.dataset.i,+b.dataset.j,+b.dataset.s)}
  else if(a==='cstage'){const d=cv().date||today(),k=d+':'+b.dataset.i+(S.prac[d]?':p':'');S.stage[k]=+b.dataset.s;S.justFlipped=k;app.innerHTML=viewCards(d);const el=$('.fdots');if(el)el.scrollIntoView({block:'nearest'})}
  else if(a==='cnext'||a==='cgo'){const d=cv().date||today(),cards=deckOf(d)||[],s=cSrc(d);S.showRev=false;if(a==='cgo')S.cIdx[d]=+b.dataset.i;else{const cur=S.cIdx[d]||0;let nx=cards.findIndex((x,k)=>k>cur&&!doneIn(x,k,s));if(nx<0)nx=cards.findIndex((x,k)=>!doneIn(x,k,s));S.cIdx[d]=nx<0?cards.length:nx}app.innerHTML=viewCards(d);const el=$('.fdots');if(el)el.scrollIntoView({block:'nearest'})}
@@ -1036,6 +1229,10 @@ route(true);
  const snap=(path,key,build)=>S.db.collection(path).limit(1000).onSnapshot(q=>{build(q.docs);ready(key)},fail);
  snap('drills','d',docs=>{const nx={};docs.forEach(x=>{nx[x.id]=x.data()});for(const[k,v]of Object.entries(S.drills))if(!nx[k]&&v)nx[k]=v;S.drills=nx});
  snap('days','y',docs=>{const nx={};docs.forEach(x=>{nx[x.id]=x.data()});const had=!!S.days[today()];S.days=nx;if(!had&&nx[today()]&&!S.gen.busy&&cv().v==='today')viewKey=''});
+ const one=(q,id)=>{const x=q.docs.find(d=>d.id===id);return x?x.data():{}};
+ S.db.collection('settings').limit(20).onSnapshot(q=>{S.cfg=Object.assign({dailyGen:true},one(q,'app'));if(S.loaded)route()},()=>{});
+ S.db.collection('config').limit(20).onSnapshot(q=>{S.adm=Object.assign({owner:'',admins:[]},one(q,'admins'));if(!S.adm.owner&&S.uid&&!S.admTry){S.admTry=1;S.db.doc('config/admins').set({owner:S.uid,admins:[]}).catch(()=>{})}if(S.loaded&&cv().v==='team')route(true)},()=>{});
+ S.db.collection('pending').limit(500).onSnapshot(q=>{const nx={};q.docs.forEach(x=>{nx[x.id]=x.data()});for(const[k,v]of Object.entries(S.pend))if(v&&!nx[k])nx[k]=v;S.pend=nx;updateBar();setTimeout(processPending,800)},()=>{});
  snap('subs','s',docs=>{const nx={};docs.forEach(x=>{nx[x.id]=x.data()});for(const[k,v]of Object.entries(S.subs))if(v&&v.local&&!nx[k])nx[k]=v;S.subs=nx});
  S.db.collection('decks').limit(400).onSnapshot(q=>{const nx={};q.docs.forEach(x=>{nx[x.id]=x.data()});for(const[k,v]of Object.entries(S.decks))if(!nx[k]&&v)nx[k]=v;S.decks=nx;S.cache.clear();if(S.loaded)route()},()=>{});
  S.db.collection('cardsubs').limit(1000).onSnapshot(q=>{const nx={};q.docs.forEach(x=>{nx[x.id]=x.data()});for(const[k,v]of Object.entries(S.localCS)){const kk=csKey(k,S.uid);if(!nx[kk]||((nx[kk].answers||[]).filter(a=>a!=null).length<(v.answers||[]).filter(a=>a!=null).length))nx[kk]=v}S.csubs=nx;S.cache.clear();if(S.loaded)route()},()=>{});
